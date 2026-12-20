@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بقالة حومتك - التوصيل السريع</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: #f4f6f8; color: #222; padding-bottom: 85px; }
+    header { background: #16a34a; color: #fff; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 20; }
+    header h1 { margin: 0; font-size: 18px; }
+    .top-btn { background: rgba(255,255,255,0.2); border: 1px solid #fff; color: #fff; padding: 7px 12px; border-radius: 8px; font-size: 13px; font-weight: bold; cursor: pointer; }
+    .box { background: #fff; margin: 12px; padding: 14px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    select, input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-size: 14px; margin-top: 6px; margin-bottom: 10px; }
+    label { font-size: 13px; font-weight: bold; color: #444; }
+    .cats { display: flex; gap: 8px; overflow-x: auto; padding: 0 12px 8px; }
+    .cat-btn { border: none; background: #e5e7eb; padding: 8px 14px; border-radius: 20px; white-space: nowrap; cursor: pointer; font-weight: bold; }
+    .cat-btn.active { background: #16a34a; color: #fff; }
+    .product { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid #eee; }
+    .product:last-child { border-bottom: none; }
+    .prod-img { width: 70px; height: 70px; object-fit: cover; border-radius: 10px; background: #f1f5f9; border: 1px solid #e2e8f0; flex-shrink: 0; }
+    .prod-info { flex: 1; }
+    .promo-badge { display: inline-block; background: #ef4444; color: #fff; font-size: 11px; padding: 2px 7px; border-radius: 6px; font-weight: bold; margin-bottom: 4px; }
+    .shop-tag { font-size: 12px; color: #16a34a; font-weight: bold; }
+    .price { font-weight: bold; color: #111; margin-top: 4px; font-size: 15px; }
+    .add-btn { background: #16a34a; color: #fff; border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+    .cart-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #111; color: #fff; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; z-index: 20; }
+    .order-btn { background: #22c55e; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    
